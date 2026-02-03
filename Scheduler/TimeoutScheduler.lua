@@ -33,7 +33,7 @@ OnInit.module("ReactiveX/Scheduler/TimeoutScheduler", function(require)
 
     ---@param task TimerQueueSubscription
     function TimeoutScheduler:unschedule(task)
-        self.timerQueue:cancel(task.timerQueueTask)
+        task.timerQueueTask:disable()
     end
 
     return TimeoutScheduler

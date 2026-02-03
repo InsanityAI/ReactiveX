@@ -60,7 +60,7 @@ OnInit.module("ReactiveX/Subject/BehaviorSubject", function(require)
 
     --- Returns the last value emitted by the BehaviorSubject, or the initial value passed to the
     -- constructor if nothing has been emitted yet.
-    --- @return any
+    --- @return ...
     function BehaviorSubject:getValue()
         if self.value ~= nil then
             return ReactiveXUtil.unpack(self.value)
